@@ -1,0 +1,39 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,600;0,700;0,800;1,800&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap');
+
+@theme {
+  --font-headline: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: #652fe7;
+  --color-primary-container: #a98fff;
+  --color-secondary: #006859;
+  --color-secondary-container: #68fadd;
+  --color-tertiary: #9d365d;
+  --color-tertiary-container: #ff8db2;
+  --color-surface: #fdf3ff;
+  --color-on-surface: #38274c;
+  --color-surface-container-low: #f9edff;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-high: #efdbff;
+  --color-surface-container-highest: #ebd4ff;
+  --color-outline-variant: #bba4d2;
+
+  --radius-xl: 1.5rem;
+  --radius-2xl: 2rem;
+  --radius-3xl: 3rem;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-body;
+  }
+}
+
+.glass {
+  @apply bg-surface/80 backdrop-blur-xl;
+}
+
+.editorial-shadow {
+  box-shadow: 0 24px 32px -12px rgba(56, 39, 76, 0.06);
+}
